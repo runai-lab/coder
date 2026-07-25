@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://run.ceo/docs
+    about: Guides, reference, configuration, permissions model, and data policy.
+  - name: Download and install
+    url: https://run.ceo/coder
+    about: Installers and the CLI install command.
+  - name: Where is the source code?
+    url: https://github.com/runai-labs/coder#whats-in-this-repository
+    about: >
+      This repository does not contain the source code for RunAI Coder.
+      It is the official home for installation instructions, documentation,
+      release notes, and the public issue tracker.
